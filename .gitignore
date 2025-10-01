@@ -1,0 +1,23 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+.venv/
+venv/
+.env
+.DS_Store
+.coverage
+htmlcov/
+.pytest_cache/
+.notebooks/
+.idea/
+.vscode/
+logs/
+
+# Build artifacts
+build/
+dist/
+
+# Local data caches
+cache/
+state/
