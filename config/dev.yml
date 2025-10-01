@@ -1,0 +1,8 @@
+graph_vector:
+  qdrant_url: http://localhost:6333
+  neo4j_url: bolt://localhost:7687
+  cache_dir: ~/.cache/utopia-indexer/dev
+  data_dir: ~/data/utopia-indexer/dev
+
+orchestrator:
+  state_dir: ./state/dev

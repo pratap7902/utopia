@@ -1,0 +1,19 @@
+repositories:
+  - id: monolith
+    path: ~/code/monolith
+    service_domain: core
+    component_type: monolith
+    depends_on: []
+  - id: payments-service
+    path: ~/code/services/payments
+    service_domain: payments
+    component_type: microservice
+    depends_on:
+      - monolith
+  - id: menu-sync
+    path: ~/code/services/menu-sync
+    service_domain: catalog
+    component_type: microservice
+    depends_on:
+      - monolith
+      - payments-service
