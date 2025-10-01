@@ -1,0 +1,27 @@
+environment: dev
+
+graph_vector:
+  qdrant_url: http://localhost:6333
+  qdrant_api_key: null
+  collection_name: code_chunks
+  neo4j_url: bolt://localhost:7687
+  neo4j_user: neo4j
+  neo4j_password: coderag123
+  embedding_model: sentence-transformers/all-MiniLM-L6-v2
+  max_chunk_size: 8000
+  batch_size: 25
+  max_workers: 4
+  include_call_graph: true
+  include_inheritance: true
+  include_data_flow: true
+  calculate_complexity: true
+  default_search_limit: 10
+  max_graph_context: 5
+  cache_dir: ~/.cache/utopia-indexer
+  data_dir: ~/data/utopia-indexer
+
+orchestrator:
+  state_dir: ./state
+  default_branch: main
+  concurrency: 1
+  repo_registry: config/repos.yml

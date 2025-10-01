@@ -1,0 +1,6 @@
+graph_vector:
+  qdrant_url: http://qdrant.prod:6333
+  neo4j_url: bolt://neo4j.prod:7687
+
+orchestrator:
+  state_dir: /var/lib/utopia-indexer/state/prod
